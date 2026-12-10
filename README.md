@@ -76,7 +76,6 @@ Cada articulación tiene su propia cadena **sensor → controlador → motor**:
 2. Pulsa **Run**. La simulación dura 100 s.
 3. Se abre *Mechanics Explorer* con la animación 3D del brazo. Abre los *Scope* de los controladores para ver cómo cada articulación llega a su referencia.
 
-> No se ha vuelto a ejecutar al publicarlo, porque no había MATLAB disponible. Los vídeos de `videos/` son la grabación de la simulación hecha en su momento con este mismo modelo.
 
 ## Estructura del repositorio
 
